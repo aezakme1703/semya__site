@@ -20,7 +20,8 @@ items.forEach((item, index) => {
         // Убираем активные классы у всех карточек
         cards.forEach((item, id) => {
             if (id != index) {
-
+                // item.style.transform = `scale(0.95)`
+                // item.style.border = `none`
                 item.classList.remove('opened')
                 const descrOfItem = item.querySelector('.full__descr')
                 if (descrOfItem && descrOfItem.classList) {
@@ -28,18 +29,27 @@ items.forEach((item, index) => {
                 }
             }
         })
+        
+        // items.forEach((item, id) => {
+        //     if (id != index) {
+        //         item.style.border = `none`
+        //     }
+        //     else {
+
+        //     }
+        // })
+
 
         descr.classList.toggle('show')
         currentCard.classList.toggle('opened')
 
 
-        // if (!descr.classList.contains('show')) {
-        //     descr.classList.add('show')
-        //     currentCard.classList.add('opened')
+        // if (descr.classList.contains('show')) {
+        //     item.style.border = `5px solid #D8CEDE`
         // }
         // else {
-        //     descr.classList.remove('show')
-        //     currentCard.classList.remove('opened')
+        //     item.style.border = `none`
+
         // }
         
     })

@@ -99,8 +99,6 @@ a {
 
 .hero__item.opened::before {
     clip-path: inset(0 0 0 0);
-    /* outline: 3px solid #D8CEDE;
-    outline-offset: -5px; */
     box-shadow: 
         0 5px 15px rgba(0, 0, 0, 0.2),
         0 15px 35px rgba(216, 206, 222, 0.3),
@@ -116,14 +114,15 @@ a {
     max-width: 300px;
     transform: scale(0.95);
     margin-bottom: 10px;
-    /* margin: 30px 10px 20px 20px; */
     transition: all ease 200ms;
     cursor: pointer;
 }
-.hero__item img:hover {
+
+@media (hover: hover) and (pointer: fine) {
+    .hero__item img:hover {
     opacity: 0.8;
-    transform: scale(1);
     border: 5px solid #D8CEDE;
+}
 }
 .hero__item-name {
     color: #D8CEDE;
@@ -180,7 +179,6 @@ a {
 
 @media (max-width: 1100px) {
     .content__heroes {
-        /* flex-wrap: nowrap; */
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         place-items: center;
@@ -239,8 +237,8 @@ a {
 }
 @media (max-width: 400px) {
     .hero__item {
-        max-width: 130px;
-        height: 440px;
+        max-width: 120px;
+        height: 450px;
         padding-left: 5px;
     }
     .content__title {
@@ -264,5 +262,13 @@ a {
     }
     .hero__item-name {
         font-size: 20px;
+
     }
+    .hero__item-name {
+        margin: 0 auto;
+        font-size: 20px;
+        margin-bottom: 7px;
+        letter-spacing: 1px;    
+    }
+
 }
